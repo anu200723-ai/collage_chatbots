@@ -1,4 +1,4 @@
-# collage_chatbots
+# college_chatbots
 A simple python chatbot that answer college realted questions like fees,timings,courses and location using if-else conditions.
 
 #how to run 
